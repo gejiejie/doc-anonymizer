@@ -1,0 +1,8 @@
+# 运行时依赖（Windows）
+python-docx>=1.1.0
+openpyxl>=3.1.0
+cryptography>=42.0.0
+tkinterdnd2>=0.4.2
+
+# 打包为 exe 时需要
+pyinstaller>=6.0

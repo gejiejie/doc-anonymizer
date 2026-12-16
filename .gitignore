@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+build/
+dist/
+
+# 本机产生的数据与映射表（切勿提交）
+映射表_勿发/
+*.key.json
+*.dat
+*.jsonl
+列规则.json
+我的词表_导出.json
+*.docx
+*.xlsx
+*.doc
+*.xls
+*.pdf
+*.zip
+*.exe
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
